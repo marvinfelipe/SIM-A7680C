@@ -11,8 +11,8 @@
 char a, b;
 const char apn[]       = "internet"; // Change this to your carrier's APN
 // SMS recipient and message
-const char* recipientNumber = "+639939087828";
-const char* message = "gago ka, gina texan ka subong ka pc ko HAHAHAHAHAH"; 
+const char* recipientNumber = "+639---------";
+const char* message = "Hello Pakyu"; 
 #ifdef DUMP_AT_COMMANDS
 #include <StreamDebugger.h>
 StreamDebugger debugger(SerialAT, SerialMon);
